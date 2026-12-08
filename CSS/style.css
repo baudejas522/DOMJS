@@ -1,0 +1,15 @@
+.vip{
+    background-color: #356566;
+    color: #685;
+}
+
+.text{
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.block{
+    margin:0 auto;
+    padding: 20px
+}
+
